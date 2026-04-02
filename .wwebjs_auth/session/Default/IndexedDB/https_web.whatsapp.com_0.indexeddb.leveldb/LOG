@@ -1,0 +1,46 @@
+2026/04/02-15:09:00.970 3a9c Reusing MANIFEST E:\projecte\Whatsapp_Notify\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-15:09:00.973 3a9c Recovering log #1193
+2026/04/02-15:09:01.032 3a9c Reusing old log E:\projecte\Whatsapp_Notify\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001193.log 
+2026/04/02-15:09:02.143 2100 Compacting 1@1 + 1@2 files
+2026/04/02-15:09:02.362 2100 Generated table #1202@1: 51038 keys, 2215561 bytes
+2026/04/02-15:09:02.368 2100 Generated table #1203@1: 401 keys, 25479 bytes
+2026/04/02-15:09:02.369 2100 Compacted 1@1 + 1@2 files => 2241040 bytes
+2026/04/02-15:09:02.371 2100 compacted to: files[ 0 0 15 0 0 0 0 ]
+2026/04/02-15:09:02.373 2100 Delete type=2 #1159
+2026/04/02-15:09:02.373 2100 Delete type=2 #1195
+2026/04/02-15:09:18.864 2100 Level-0 table #1205: started
+2026/04/02-15:09:18.922 2100 Level-0 table #1205: 1307970 bytes OK
+2026/04/02-15:09:18.924 2100 Delete type=0 #1193
+2026/04/02-15:09:18.961 2100 Compacting 1@0 + 0@1 files
+2026/04/02-15:09:19.045 2100 Generated table #1206@0: 24723 keys, 609896 bytes
+2026/04/02-15:09:19.073 2100 Generated table #1207@0: 6679 keys, 187680 bytes
+2026/04/02-15:09:19.073 2100 Compacted 1@0 + 0@1 files => 797576 bytes
+2026/04/02-15:09:19.074 2100 compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/02-15:09:19.565 8b8 Compacting 1@1 + 11@2 files
+2026/04/02-15:09:19.772 8b8 Generated table #1208@1: 50725 keys, 2216028 bytes
+2026/04/02-15:09:20.007 8b8 Generated table #1209@1: 59810 keys, 2228102 bytes
+2026/04/02-15:09:20.109 8b8 Generated table #1210@1: 11322 keys, 2161794 bytes
+2026/04/02-15:09:20.186 8b8 Generated table #1211@1: 1908 keys, 2153931 bytes
+2026/04/02-15:09:20.246 8b8 Generated table #1212@1: 1841 keys, 2143731 bytes
+2026/04/02-15:09:20.322 8b8 Generated table #1213@1: 2902 keys, 2152840 bytes
+2026/04/02-15:09:20.385 8b8 Generated table #1214@1: 2110 keys, 2141741 bytes
+2026/04/02-15:09:20.509 8b8 Generated table #1215@1: 11342 keys, 2168708 bytes
+2026/04/02-15:09:20.699 8b8 Generated table #1216@1: 29061 keys, 2271465 bytes
+2026/04/02-15:09:20.877 8b8 Generated table #1217@1: 28641 keys, 2238460 bytes
+2026/04/02-15:09:20.890 8b8 Generated table #1218@1: 1459 keys, 136617 bytes
+2026/04/02-15:09:20.890 8b8 Compacted 1@1 + 11@2 files => 22013417 bytes
+2026/04/02-15:09:20.891 8b8 compacted to: files[ 0 1 15 0 0 0 0 ]
+2026/04/02-15:09:20.892 8b8 Delete type=2 #1160
+2026/04/02-15:09:20.893 8b8 Delete type=2 #1161
+2026/04/02-15:09:20.893 8b8 Delete type=2 #1162
+2026/04/02-15:09:20.893 8b8 Delete type=2 #1163
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1164
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1165
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1166
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1167
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1168
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1202
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1203
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1205
+2026/04/02-15:09:20.894 8b8 Delete type=2 #1206
+2026/04/02-15:09:21.163 2100 Compacting 1@1 + 4@2 files
